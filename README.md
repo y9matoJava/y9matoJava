@@ -55,15 +55,8 @@ Backend Development
     <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=y9matoJava&repo=distributed-web-crawler-search&hide_border=true&theme=transparent" alt="Distributed Web Crawler and Search project" />
   </a>
   <a href="https://github.com/y9matoJava/itmo-pastbin">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=y9matoJava&repo=itmo-pastbin&hide_border=true&theme=transparent" alt="ITMO Pastbin project" />
+    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=y9matoJava&repo=itmo-pastbin&hide_border=true&theme=transparent" alt="Pastbin project" />
   </a>
-</p>ITMO Pastbin — a paste-sharing service built with Java 17 and Spring Boot.
-- PostgreSQL and Spring Data JPA
-- Redis-based ID generation using an atomic counter
-- Caching with Spring Cache
-- Rate limiting using Redis and HandlerInterceptor
-- MinIO / S3 storage integration
-- Docker Compose
 GitHub Statistics
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=y9matoJava&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
